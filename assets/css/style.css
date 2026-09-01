@@ -127,7 +127,7 @@ textarea:focus:not(:focus-visible) {
   font-family: var(--font-headings);
   font-weight: 600;
   padding: 12px 28px;
-  border-radius: var(--border-radius-pill);
+  border-radius: var(--border-radius-pill) !important;
   transition: all var(--transition-normal);
   display: inline-flex;
   align-items: center;
@@ -141,6 +141,7 @@ textarea:focus:not(:focus-visible) {
   background-color: var(--primary);
   color: #FFFFFF;
   box-shadow: var(--shadow-primary);
+  border-radius: var(--border-radius-pill) !important;
 }
 
 .btn-custom-primary:hover {
@@ -154,6 +155,7 @@ textarea:focus:not(:focus-visible) {
   background-color: transparent;
   border-color: var(--primary);
   color: var(--primary);
+  border-radius: var(--border-radius-pill) !important;
 }
 
 .btn-custom-secondary:hover {
@@ -168,6 +170,7 @@ textarea:focus:not(:focus-visible) {
   color: #172033;
   font-family: var(--font-kids);
   font-size: 1.1rem;
+  border-radius: var(--border-radius-pill) !important;
 }
 
 .btn-custom-accent:hover {
@@ -175,6 +178,54 @@ textarea:focus:not(:focus-visible) {
   color: #172033;
   transform: translateY(-2px);
   box-shadow: 0 10px 20px -5px rgba(245, 158, 11, 0.4);
+}
+
+/* Unified Corner Radius: Primary Buttons, Secondary Buttons & Section Labels */
+.btn,
+.btn-primary,
+.btn-secondary,
+.btn-outline-primary,
+.btn-outline-secondary,
+.btn-light,
+.btn-sm,
+.btn-lg,
+.price-toggle-btn {
+  border-radius: var(--border-radius-pill) !important;
+}
+
+/* Section Labels & Badges with consistent corner radius */
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 18px;
+  font-size: 0.85rem;
+  font-family: var(--font-kids);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: var(--border-radius-pill) !important;
+  margin-bottom: 14px;
+  background-color: rgba(37, 99, 235, 0.08);
+  color: var(--primary);
+  border: 1px solid rgba(37, 99, 235, 0.18);
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.04);
+}
+
+.section-label.section-label-accent {
+  background-color: rgba(245, 158, 11, 0.12);
+  color: #B45309;
+  border-color: rgba(245, 158, 11, 0.25);
+  box-shadow: 0 2px 6px rgba(245, 158, 11, 0.06);
+}
+
+.badge,
+.hero-tagline,
+.section-tag,
+.course-tag,
+.course-age-badge,
+.subscription-badge {
+  border-radius: var(--border-radius-pill) !important;
 }
 
 /* Navigation Header */
@@ -857,17 +908,25 @@ body.dark-mode .rtl-toggle-btn:hover {
   height: 38px;
   border-radius: 50%;
   background-color: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.08);
   display: flex;
   align-items: center;
   justify-content: center;
   color: var(--text-secondary);
+  text-decoration: none;
   transition: all var(--transition-fast);
 }
 
 .social-icon-btn:hover {
-  background-color: var(--primary);
-  color: #FFFFFF;
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  color: #FFFFFF !important;
   transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+.social-icon-btn:hover svg {
+  color: #FFFFFF !important;
 }
 
 .payment-badges {
@@ -1163,7 +1222,7 @@ strong,
 }
 
 .navbar-brand:hover .brand-logo-icon {
-  transform: translateY(-2px) rotate(15deg);
+  transform: translateY(-2px) rotate(-8deg) scale(1.05);
 }
 
 /* Footer Brand Logo styling */

@@ -210,11 +210,14 @@ body.dark-mode .custom-footer-link:hover {
 }
 body.dark-mode .social-icon-btn {
   background-color: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.1);
   color: var(--text-secondary);
 }
 body.dark-mode .social-icon-btn:hover {
-  background-color: var(--primary);
-  color: #FFFFFF;
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
 }
 body.dark-mode .payment-badge {
   background-color: rgba(255, 255, 255, 0.05);
@@ -357,4 +360,17 @@ body.dark-mode .btn-light {
 body.dark-mode .btn-light:hover {
   background-color: rgba(255, 255, 255, 0.1) !important;
   color: var(--text-primary) !important;
+}
+
+/* Dark Mode Section Labels */
+body.dark-mode .section-label {
+  background-color: rgba(37, 99, 235, 0.18);
+  color: #93C5FD;
+  border-color: rgba(37, 99, 235, 0.35);
+}
+
+body.dark-mode .section-label.section-label-accent {
+  background-color: rgba(245, 158, 11, 0.18);
+  color: #FDE047;
+  border-color: rgba(245, 158, 11, 0.35);
 }
